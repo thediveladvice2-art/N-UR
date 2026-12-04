@@ -25,3 +25,12 @@ Deploy the folder to an HTTPS host, open its URL in Chrome, then use **Install a
 3. Integrate FPL data safely and build team/fixture/gameweek views.
 4. Add optional encrypted cloud sync and robust backup/restore.
 5. Test on the target Android device and improve accessibility/performance.
+
+
+## Version 0.3.0 updates
+- Added a global Undo button for the latest saved changes (up to 30 steps, stored on this device).
+- Added a visual starting-XI pitch in Fantasy Lab.
+- Added date-based daily prompts across English Lab, Daily Command, Knowledge Vault, Gaming Zone and Fantasy Lab.
+- Fantasy team data refreshes automatically when Fantasy Lab is opened, and can still be refreshed manually.
+
+Daily prompts rotate locally by date; they are not live external news feeds. Fantasy statistics are fetched from the public Fantasy Premier League API when the section loads.
