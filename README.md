@@ -34,3 +34,11 @@ Deploy the folder to an HTTPS host, open its URL in Chrome, then use **Install a
 - Fantasy team data refreshes automatically when Fantasy Lab is opened, and can still be refreshed manually.
 
 Daily prompts rotate locally by date; they are not live external news feeds. Fantasy statistics are fetched from the public Fantasy Premier League API when the section loads.
+
+
+## Version 0.3.1 fixes
+- Undo now starts with an initial saved state, so the first change can be undone.
+- Fantasy picks fall back to the most recent gameweek whose public picks are available, instead of leaving the pitch empty when the current gameweek is not yet published.
+- Player rows show gameweek points when live data is available and season totals separately.
+- Service-worker cache version bumped so the new app files replace the previous cached build.
+- Daily prompts continue to rotate by date across the app sections; these are local prompts, not live external news.
